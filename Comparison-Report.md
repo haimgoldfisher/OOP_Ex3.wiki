@@ -6,6 +6,7 @@ A few important notes before we start comparing the two projects:
 * In Shortest Path, the source is the first node and the destination is the last node. In Java we only return the list of the path, because the distance has a whole other function and it won't be fair the use both functions (path + dist).
 * Computer Info: Processor - Intel(R) Core(TM) i5 -1035G1 CPU @ 1.00GHz 1.19 GHz, RAM - 20.0 GB (19.8 GB usable) 
 
+## Part I: A0-T0 Graphs
 
 | **Graph**  | **# Nodes** | **# Edges** |  **Language**  | `Load & Save`    | `Shortest Path`  | `Center Point`   | `TPS`            |
 |------------|-------------|-------------|----------------|------------------|------------------|------------------|------------------|
@@ -24,7 +25,31 @@ A few important notes before we start comparing the two projects:
 | T0         | 4           | 5           | Java           | FAILED           | FAILED           | FAILED           | FAILED           |
 | T0         | 4           | 5           | Python         | 2 ms             | 8 ms (0, 3)      |  16 ms           | 3 ms (0, 1, 3)   |
 
-## Random Graphs
+### Load & Save Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/load_save_a.png?raw=true" height=300 weight=600/>
+</p>
+
+### Shortest Path Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/shortest_path_a.png?raw=true" height=300 weight=600/>
+</p>
+
+### Center Point Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/center_a.png?raw=true" height=300 weight=600/>
+</p>
+
+### TPS Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/tps_a.png?raw=true" height=300 weight=600/>
+</p>
+
+## Part II: Random Graphs: (100 - 1,000,000) Nodes
 
 | **Graph**  | **# Nodes** | **# Edges**  |  **Language**  | `Load & Save`    | `Shortest Path`   | `Center Point`   | `TPS`                     |
 |------------|-------------|--------------|----------------|------------------|-------------------|------------------|---------------------------|
@@ -38,3 +63,28 @@ A few important notes before we start comparing the two projects:
 | 100,000    | 100,000     | 1,000,000    | Python         | 15.102 s         | 13.194s (0,99999) | TimeoutException | 27.053 s  (0,50000,99999) |
 | 1,000,000  | 1,000,000   | 10,000,000   | Java           | OutOfMemoryError | 22.542s (0,999999)| TimeoutException | OutOfMemoryError          |
 | 1,000,000  | 1,000,000   | 10,000,000   | Python         | 3 m 3.487 s      | 3m 4.5s (0,999999)| TimeoutException | 6m 37s  (0,500000,999999) |
+
+### Load & Save Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/load_save.png?raw=true" height=300 weight=600/>
+</p>
+
+### Shortest Path Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/shortest_path.png?raw=true" height=300 weight=600/>
+</p>
+
+### Center Point Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/center.png?raw=true" height=300 weight=600/>
+</p>
+
+### TPS Comparison:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/tps.png?raw=true" height=300 weight=600/>
+</p>
+
