@@ -6,6 +6,7 @@ A few important notes before we start comparing the two projects:
 * In Shortest Path, the source is the first node and the destination is the last node. In Java we only return the list of the path, because the distance has a whole other function and it won't be fair the use both functions (path + dist).
 * Computer Info: Processor - Intel(R) Core(TM) i5 -1035G1 CPU @ 1.00GHz 1.19 GHz, RAM - 20.0 GB (19.8 GB usable) 
 
+
 ## Part I: A0-T0 Graphs
 
 | **Graph**  | **# Nodes** | **# Edges** |  **Language**  | `Load & Save`    | `Shortest Path`  | `Center Point`   | `TSP`            |
@@ -88,3 +89,16 @@ A few important notes before we start comparing the two projects:
 <img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/tps.png?raw=true" height=300 weight=600/>
 </p>
 
+## Part III: Summary
+
+## Comparison of completed cases:
+
+ <p align="center">
+<img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/comp.png?raw=true" height=300 weight=600/>
+</p>
+
+## Conclusions:
+
+1. From the graphs shown it is easy to see that in cases with small graphs, Python's project is more efficient than Java's. In contrast, the larger the graphs, the more Java's project surpasses that of Python.
+2. It should be noted that in cases with large graphs, Java's project returns a missing error instead of a memory. In Python's project, however, this does not happen. This can be explained by the fact that in Python's project there is no edge type object. This causes there to be fewer objects in memory.
+3. It is important to say that Java's project does not recognize cases where the vertex has no location. Therefore, not all cases of T0 worked in the Java project. This gave Python an advantage in terms of the amount of cases completed.
