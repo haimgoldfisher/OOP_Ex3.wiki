@@ -8,7 +8,7 @@ A few important notes before we start comparing the two projects:
 
 ## Part I: A0-T0 Graphs
 
-| **Graph**  | **# Nodes** | **# Edges** |  **Language**  | `Load & Save`    | `Shortest Path`  | `Center Point`   | `TPS`            |
+| **Graph**  | **# Nodes** | **# Edges** |  **Language**  | `Load & Save`    | `Shortest Path`  | `Center Point`   | `TSP`            |
 |------------|-------------|-------------|----------------|------------------|------------------|------------------|------------------|
 | A0         | 11          | 22          | Java           | 190 ms           | 154 ms (0,10)    |  192 ms          | 164 ms  (0,5,10) |
 | A0         | 11          | 22          | Python         | 5 ms             | 10 ms  (0,10)    |  6 ms            | 3 ms    (0,5,10) |
@@ -51,7 +51,7 @@ A few important notes before we start comparing the two projects:
 
 ## Part II: Random Graphs: (100 - 1,000,000) Nodes
 
-| **Graph**  | **# Nodes** | **# Edges**  |  **Language**  | `Load & Save`    | `Shortest Path`   | `Center Point`   | `TPS`                     |
+| **Graph**  | **# Nodes** | **# Edges**  |  **Language**  | `Load & Save`    | `Shortest Path`   | `Center Point`   | `TSP`                     |
 |------------|-------------|--------------|----------------|------------------|-------------------|------------------|---------------------------|
 | 100        | 100         | 1,000        | Java           | 253 ms           | 233 ms (0,99)     | 395 ms           | 396 ms  (0,50,99)         |
 | 100        | 100         | 1,000        | Python         | 19 ms            | 10 ms (0,99)      | 244 ms           | 30  ms  (0,50,99)         |
@@ -82,7 +82,7 @@ A few important notes before we start comparing the two projects:
 <img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/center.png?raw=true" height=300 weight=600/>
 </p>
 
-### TPS Comparison:
+### TSP Comparison:
 
  <p align="center">
 <img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/tps.png?raw=true" height=300 weight=600/>
