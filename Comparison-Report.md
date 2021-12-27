@@ -43,7 +43,7 @@ A few important notes before we start comparing the two projects:
 <img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/center_a.png?raw=true" height=300 weight=600/>
 </p>
 
-### TPS Comparison:
+### TSP Comparison:
 
  <p align="center">
 <img align="center" src="https://github.com/haimgoldfisher/OOP_Ex3/blob/master/pics/tps_a.png?raw=true" height=300 weight=600/>
